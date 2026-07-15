@@ -31,6 +31,8 @@ To deploy on Vercel:
 4. Use the default static build settings.
 5. Deploy the project.
 
+Vercel automatically provisions HTTPS for your deployed site.
+
 ## Files
 
 - `index.html` – main page
