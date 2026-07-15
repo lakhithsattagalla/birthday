@@ -19,6 +19,18 @@ This project uses GitHub Actions to deploy from the `main` branch.
 - Expected site URL:
   `https://lakhithsattagalla.github.io/birthday/`
 
+## Vercel Deployment
+
+This site is also configured for Vercel with `vercel.json` for static deployment.
+
+To deploy on Vercel:
+
+1. Sign in to Vercel.
+2. Click **New Project**.
+3. Import the GitHub repository `lakhithsattagalla/birthday`.
+4. Use the default static build settings.
+5. Deploy the project.
+
 ## Files
 
 - `index.html` – main page
